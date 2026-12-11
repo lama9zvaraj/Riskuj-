@@ -17,7 +17,11 @@ window.RISKUJ_DATA = [
     "q": "Kolik km je z Bolíkova do Matějovce?",
     "img": "img/t0_300.jpg"
    },
-   null,
+   {
+    "v": 400,
+    "q": "Kde to je?",
+    "img": "img/t0_400.jpg"
+   },
    {
     "v": 500,
     "q": "Kde to je?",
